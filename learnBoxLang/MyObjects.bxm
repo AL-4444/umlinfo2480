@@ -7,16 +7,7 @@
 
 
 
-<h3>My Objects</h3>
 
-<p>
-    Take one of your 10 Books in Excel books and create
-    a BoxLang structure out of its metadata.
-    Use multiple structures to model as much of the
-    metadata as you can, including data from your
-    Excel sheets. When you are done, dump out
-    each of the objects you created.
-</p>
 
 <bx:set myBook = {
     title: "The Paris Architect",
